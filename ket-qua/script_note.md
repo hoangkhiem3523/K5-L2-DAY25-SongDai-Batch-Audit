@@ -1,0 +1,17 @@
+# Ghi chú script · Nhóm SongDai
+
+1. **Quy tắc đo cả batch bắt được gì, với ngưỡng nào:**
+   - `batch_rule_base` (`L-Z`, yêu cầu `n ≥ 15`, `|median(base − ground_z)| > 0,25 m` và `e2_rate > 35%`): bắt được **`lo6`** trên cả `Car` (`n = 117`, `median_dz = +0,518 m`, `e2_rate = 77,8%`) và `Cyclist` (`n = 56`, `median_dz = +0,555 m`, `e2_rate = 71,4%`).
+   - `batch_rule_size` (`L-SIZE`, yêu cầu `n ≥ 15`, trung vị `(l, w, h)` ngoài Bảng 4.3 và `in_4_3_rate < 25%`): bắt được **`lo4`** trên `Car` (`n = 135`, trung vị `3,54 × 1,49 × 1,27 m`, `in_4_3_rate = 0,0%`, co nhỏ ~`0,85×` so với trung vị liên lô `4,04 × 1,73 × 1,50 m`; trong khi `Cyclist` vẫn đạt `96,7%`).
+   - `batch_rule_xy` (`L-XY`, yêu cầu `n ≥ 15`, `shift > 0,25 m` và độ nhất quán cùng dấu `≥ 72%` trên `x` hoặc `y` với `|median| > 0,18 m`): bắt được **`lo1`** trên `Cyclist` (`n = 65`, `median_dxy = [−0,213, +0,240] m`, `shift = 0,321 m`, tỉ lệ cùng dấu `81,5%` trục `x` và `92,3%` trục `y`, cao hơn >10× so với `lo3`–`lo6` vốn chỉ `0,005–0,042 m`).
+   - `batch_rule_yaw` (`L-YAW`, `n_pairs ≥ 8`, tỉ lệ `Cyclist` lệch yaw `> 135°` so với `Car` gần nhất trong `8 m` vượt `45%`): chưa lô nào vượt ngưỡng `45%` (`lo3` cao nhất `41,2%` trên `17` cặp, `lo6` `37,0%` trên `27` cặp).
+
+2. **Cảnh báo nhầm đã thấy (batch nào, vì sao):**
+   - **Starter `batch_rule_base` (so `base` với hằng số `REF_BASE` thay vì mặt đất cục bộ `ctx.ground_z`):** báo nhầm `L-Z` trên `lo1`, `lo3`, `lo4` vì độ cao mặt đường khác nhau theo cảnh (`lo1`/`lo4` có `Cyclist` `base ≈ −1,18/−1,14 m` nhưng `median_dz` so với `ground_z` chỉ `0,21 m`) và vì mẫu quá nhỏ (`lo3 Pedestrian` chỉ có `n = 7`). Khi chuyển sang `base − ground_z` và nâng `n ≥ 15`, các cảnh báo nhầm này biến mất.
+   - **Bản thử đầu `batch_rule_xy` (chỉ kiểm `shift > 0,25 m`, chưa kiểm độ nhất quán cùng dấu):** báo nhầm `L-XY` trên `Car` ở `lo1`, `lo2`, `lo6` (`median_dx ≈ −0,26` đến `−0,55 m`) do hiệu ứng tự che khuất LiDAR (tia LiDAR chỉ chiếu vào mặt xe quay về ego, nên điểm nằm lệch về phía ego với IQR rất rộng `−1,30` đến `+0,48 m`, tỉ lệ cùng dấu chỉ `50–57%`). Thêm điều kiện cùng dấu `≥ 72%` đã loại sạch cảnh báo nhầm này.
+   - **Mẫu nhỏ `Pedestrian` ở `lo5` (`n = 10`):** bản thử với ngưỡng `n ≥ 10` báo nhầm `lo5` cả `L-Z` (`median_dz = 0,494 m`) và `L-SIZE` (`l = 0,98 m > 0,90 m`), nhưng `Pedestrian` trên tất cả các lô PointPillars (`lo1, lo3, lo4, lo5, lo6`) đều có `l = 0,84–0,98 m` — đây là đặc trưng chung của model kết hợp cỡ mẫu nhỏ, không phải lỗi cả lô.
+
+3. **Thứ script không bắt được và cách nhóm bù bằng cách mở box:**
+   - **Lỗi ngược hướng (`L-YAW`) khi xe chạy 2 chiều hoặc `opp_rate` cận ngưỡng** (đặc biệt `lo3` có `41,2%` `Cyclist` lệch `> 135°` so với `Car` gần nhất trong `8 m`, và `lo2` chỉ có `3` cặp trong `8 m`): script không nhìn được đầu/đuôi xe → nhóm sẽ mở ảnh camera ở Vòng 2 (`2–3` box `Cyclist`/`Car` ở `lo3` và mở ngẫu nhiên `2` box/lô ở `lo2`, `lo5`) để kiểm tra hướng thực tế.
+   - **Lỗi cả lô trên class ít mẫu (`n < 15` như `Truck = 8`, `Bus = 2` ở `lo2`, `Pedestrian = 5–13` ở các lô):** script cố tình bỏ qua để tránh báo oan → nhóm bù bằng cách ưu tiên kiểm tra thêm `Truck`/`Bus` ở `lo2` (cấp `4` lượt V2).
+   - **Lỗi `E4` (sai class), `E5` (thiếu box vật thật), `E6` (box ma ở khoảng cách xa ít điểm), `E8` (occluded):** script LiDAR không phân biệt chắc được → nhóm kết hợp kiểm ảnh camera trong T4 và ghi nhận vào báo cáo lỗi model/phiếu lỗi T5.
