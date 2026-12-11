@@ -1,3 +1,4 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
 lo1,batch,ALL,dx;dy,-0.4;0.4,L-XY ca lo (script shift_cyclist=0.321m same_sign=81.5%/92.3%; CVAT Car pp_id=405 va 978 lech dau/trai 30-40cm),220,shift_cyclist=0.321m;flags=516,shift_cyclist=0.021m;flags=507,s03f21:p7;s01f59:p41
-lo4,lo,Car,scale_lwh,1.156 1.168 1.175,L-SIZE: Car bi co nho ve trung vi lien lo va giu day,135,med_lwh=3.54x1.49x1.27m in_4_3=0.0%,med_lwh=4.09x1.74x1.50m in_4_3=57.8%,N
+lo4,lo,Car,scale_lwh,1.156 1.168 1.175,L-SIZE: Car bi co nho ve trung vi lien lo va giu day,135,med_lwh=3.54x1.49x1.27m in_4_3=0.0%,med_lwh=4.09x1.74x1.50m in_4_3=57.8%,s04f27:p10;s02f06:p31
+lo3,lo,Cyclist,dyaw,3.1416,L-YAW: 4/4 Cyclist that (pp_id=787;277;565;739) nguoc huong 180 do tren anh camera CVAT,38,opp_rate=41.2% (7/17 cap <=8m),opp_rate=17.6% (3/17 cap <=8m),s03f45:p17;s05f12:p27

@@ -21,3 +21,18 @@ lo3,s03f14,p17,Cyclist,2,P3,Y,E1,nhe,box,N,Vong 2 kiem tra lo3: Cyclist di nguoc
 lo4,s02f06,p1,Car,2,P3,Y,E3,nang,lo,Y,Vong 2 xac nhan L-SIZE: Car bi co nho L=3.09m ngoai Bang 4.3
 lo4,s03f52,p15,Car,2,P3,Y,E3,nang,lo,Y,Vong 2 xac nhan L-SIZE: Car L=3.55m thieu dau duoi xe
 lo4,s03f52,p42,Car,2,P3,Y,E3,nang,lo,Y,Vong 2 xac nhan L-SIZE: Car L=3.41m W=1.54m bi co hep
+lo3,s01f33,p23,Cyclist,2,P2,Y,E4,nhe,box,N,pp_id=802 dung huong nhung la xe dap khong nguoi (bicycle)
+lo3,s03f14,p25,Cyclist,2,P2,Y,E1,nang,lo,Y,pp_id=787 Cyclist bi nguoc huong 180 do
+lo3,s03f45,p3,Cyclist,2,P2,Y,E6,nang,box,N,pp_id=957 box ma la cai cay khong phai Cyclist
+lo3,s03f45,p2,Cyclist,2,P2,Y,E1,nang,lo,Y,pp_id=277 (score=0.71) Cyclist that bi nguoc huong 180 do (xac nhan L-YAW)
+lo3,s03f45,p34,Cyclist,2,P2,Y,E1,nang,lo,Y,pp_id=565 (score=0.66) Cyclist that bi nguoc huong 180 do (xac nhan L-YAW)
+lo3,s05f12,p4,Cyclist,2,P2,Y,E1,nang,lo,Y,pp_id=739 (score=0.88) Cyclist that bi nguoc huong 180 do (4/4 Cyclist that nguoc)
+lo3,s03f45,p17,Cyclist,3,P2,Y,E6,nhe,box,N,pp_id=474 Vong 3 xac minh lo3_fixed: khong phai xe dap (box ma/sai class)
+lo3,s05f12,p27,Cyclist,3,P2,Y,E6,nhe,box,N,pp_id=171 Vong 3 xac minh lo3_fixed: khong phai xe dap (box ma/sai class)
+lo4,s02f06,p26,Car,2,P2,Y,E6,nang,box,N,pp_id=255 box ma khong phai xe
+lo4,s03f52,p13,Car,2,P2,Y,E6,nang,box,N,pp_id=499 box ma khong phai xe
+lo4,s04f27,p1,Car,2,P2,Y,E3,nang,lo,Y,pp_id=691 xe that bi co nho vao trong (xac nhan L-SIZE)
+lo4,s03f52,p42,Car,2,P2,Y,E3,nang,lo,Y,pp_id=526 (score=0.96) xe that bi co nho (xac nhan L-SIZE)
+lo4,s02f06,p5,Car,2,P2,Y,E3,nang,lo,Y,pp_id=976 (score=0.94) xe that bi co nho (3/3 xe that bi co)
+lo4,s04f27,p10,Car,3,P2,Y,OK,,lo,Y,pp_id=626 Vong 3 xac minh lo4_fixed: box om khit cum diem LiDAR
+lo4,s02f06,p31,Car,3,P2,Y,OK,,lo,Y,pp_id=394 Vong 3 xac minh lo4_fixed: box om khit cum diem LiDAR
