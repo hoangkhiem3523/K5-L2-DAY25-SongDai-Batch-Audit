@@ -1,0 +1,2 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo4,lo,Car,scale_lwh,1.156 1.168 1.175,L-SIZE: Car bi co nho ve trung vi lien lo va giu day,135,med_lwh=3.54x1.49x1.27m in_4_3=0.0%,med_lwh=4.09x1.74x1.50m in_4_3=57.8%,N

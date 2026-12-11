@@ -1,0 +1,11 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo5,s01f18,p6,Car,1,P3,Y,,,,N,Kiem tra cheo Vong 1: hop om sat diem LiDAR do cao dung
+lo5,s01f40,p35,Car,1,P3,Y,,,,N,Kiem tra cheo Vong 1: xe ben phai dung chieu va kich thuoc
+lo6,s01f43,p3,Car,1,P3,Y,E2,nang,lo,N,Vong 1 xac nhan L-Z: day hop bay cach mat duong +0.52m
+lo6,s01f43,p10,Car,1,P3,Y,E2,nang,lo,N,Vong 1 xac nhan L-Z: day hop bay cao khong cham mat dat
+lo6,s01f43,p11,Car,1,P3,Y,E2,nang,lo,N,Vong 1 xac nhan L-Z: day hop lo lung tren diem lop xe
+lo3,s03f14,p10,Car,2,P3,Y,,,,N,Vong 2 kiem tra lo3: xe Car dung huong va kich thuoc
+lo3,s03f14,p17,Cyclist,2,P3,Y,E1,nhe,box,N,Vong 2 kiem tra lo3: Cyclist di nguoc chieu tren le duong khong phai loi ca lo
+lo4,s02f06,p1,Car,2,P3,Y,E3,nang,lo,Y,Vong 2 xac nhan L-SIZE: Car bi co nho L=3.09m ngoai Bang 4.3
+lo4,s03f52,p15,Car,2,P3,Y,E3,nang,lo,Y,Vong 2 xac nhan L-SIZE: Car L=3.55m thieu dau duoi xe
+lo4,s03f52,p42,Car,2,P3,Y,E3,nang,lo,Y,Vong 2 xac nhan L-SIZE: Car L=3.41m W=1.54m bi co hep
