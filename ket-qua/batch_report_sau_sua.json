@@ -44,22 +44,8 @@
   },
   {
     "lot": "lo6",
-    "flag": true,
-    "type": "L-Z",
-    "evidence": {
-      "n_car": 117,
-      "median_dz_car": 0.518,
-      "median_base_car": -1.23,
-      "e2_rate_car": 0.778,
-      "n_cyclist": 56,
-      "median_dz_cyclist": 0.555,
-      "median_base_cyclist": -0.89,
-      "e2_rate_cyclist": 0.714,
-      "flagged_classes": [
-        "Car",
-        "Cyclist"
-      ]
-    },
-    "rule": "batch_rule_base"
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
   }
 ]

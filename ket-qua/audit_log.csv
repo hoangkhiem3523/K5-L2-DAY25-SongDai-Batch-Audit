@@ -36,3 +36,5 @@ lo4,s03f52,p42,Car,2,P2,Y,E3,nang,lo,Y,pp_id=526 (score=0.96) xe that bi co nho 
 lo4,s02f06,p5,Car,2,P2,Y,E3,nang,lo,Y,pp_id=976 (score=0.94) xe that bi co nho (3/3 xe that bi co)
 lo4,s04f27,p10,Car,3,P2,Y,OK,,lo,Y,pp_id=626 Vong 3 xac minh lo4_fixed: box om khit cum diem LiDAR
 lo4,s02f06,p31,Car,3,P2,Y,OK,,lo,Y,pp_id=394 Vong 3 xac minh lo4_fixed: box om khit cum diem LiDAR
+lo6,s01f56,p3,Car,3,P2,Y,OK,,lo,Y,pp_id=336 Vong 3 xac minh lo6_fixed: day hop da ha -0.52m cham dung mat duong
+lo6,s02f34,p1,Car,3,P2,Y,OK,,lo,Y,pp_id=303 Vong 3 xac minh lo6_fixed: day hop khop mat duong khong con bay cao
