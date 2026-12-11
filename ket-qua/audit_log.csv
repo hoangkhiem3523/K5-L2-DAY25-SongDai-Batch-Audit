@@ -1,0 +1,13 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f29,p3,Cyclist,2,P1,Y,E4,chinh,box,N,pp_id=670 khong phai Cyclist (chon nham outlier lech lon nhat)
+lo1,s01f59,p22,Cyclist,2,P1,Y,E4,chinh,box,N,pp_id=536 khong phai Cyclist
+lo1,s03f21,p19,Cyclist,2,P1,Y,E4,nang,box,N,pp_id=309 khong phai Cyclist va bay tren cao (E2)
+lo2,s01f05,p2,Car,2,P1,Y,OK,,box,N,om khit dung huong cham dat tot
+lo2,s01f05,p8,Truck,2,P1,Y,E3,nhe,box,N,sat day dung huong nhung goc hoi lech va khong khit (giong xe cuu thuong)
+lo2,s04f12,p15,Bus,2,P1,Y,E1,nhe,box,N,dung huong dau xe nhung goc yaw hoi lech chua khit lam
+lo1,s01f29,p28,Cyclist,2,P1,Y,E6,nang,batch,N,pp_id=78 box ma tren hang rao cay khong phai Cyclist
+lo1,s01f29,p14,Cyclist,2,P1,Y,E6,nang,batch,N,pp_id=335 box ma tren hang rao cay khong phai Cyclist
+lo1,s01f29,p20,Car,2,P1,Y,E7,chinh,batch,Y,pp_id=405 hop thua dau ~30-40cm va lech trai ~30-40cm (xac nhan L-XY ca lo)
+lo1,s01f29,p33,Car,2,P1,Y,E7,chinh,batch,Y,pp_id=978 hop thua dau ~30-40cm va lech trai ~30-40cm (xac nhan L-XY ca lo)
+lo1,s03f21,p7,Car,3,P1,Y,OK,,batch,Y,pp_id=91 xac minh sau sua (--dx -0.4 --dy 0.4): om khit chuan
+lo1,s01f59,p41,Car,3,P1,Y,E6,nhe,box,N,pp_id=419 (score=0) nam ben kia duong bi hang rao cay che thieu thong tin cam/LiDAR

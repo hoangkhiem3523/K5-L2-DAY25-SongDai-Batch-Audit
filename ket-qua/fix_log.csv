@@ -1,0 +1,2 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,batch,ALL,dx;dy,-0.4;0.4,L-XY ca lo (script shift_cyclist=0.321m same_sign=81.5%/92.3%; CVAT Car pp_id=405 va 978 lech dau/trai 30-40cm),220,shift_cyclist=0.321m;flags=516,shift_cyclist=0.021m;flags=507,s03f21:p7;s01f59:p41
