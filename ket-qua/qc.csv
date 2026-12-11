@@ -1,22 +1,22 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p34,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s01f59,p1,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s01f59,p19,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s03f21,p4,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s03f49,p32,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s04f15,p11,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s04f15,p18,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s04f15,p20,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s05f39,p39,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo2,s01f05,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p2,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p26,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s02f22,p14,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s04f12,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p15,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p20,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p21,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo1,s01f29,p34,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nang,box ma khong thay tren camera va khong co dang xe
+lo1,s01f59,p1,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nang,box ma tren cai cay va day bay cao (E2)
+lo1,s01f59,p19,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,om khit tot sau sua L-XY
+lo1,s03f21,p4,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,om khit tot sau sua L-XY
+lo1,s03f49,p32,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nang,box ma tren hang rao
+lo1,s04f15,p11,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,om khit tot sau sua L-XY
+lo1,s04f15,p18,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,om khit tot sau sua L-XY
+lo1,s04f15,p20,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,om khit tot sau sua L-XY
+lo1,s05f39,p39,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nang,box ma tren hang rao
+lo2,s01f05,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,om khit tot
+lo2,s01f44,p2,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,om khit tot
+lo2,s01f44,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,chinh,dinh duoi va it diem khong ro co phai xe
+lo2,s01f44,p26,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,om khit tot
+lo2,s02f22,p14,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E7,nhe,lech tam sau/trai khoang 25-30cm
+lo2,s04f12,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,om khit tot
+lo2,s05f28,p15,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E4,chinh,sai class (thuc te la Car) va lech yaw (E1)
+lo2,s05f28,p20,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,om khit tot
+lo2,s05f28,p21,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,om khit tot
 lo3,s01f33,p5,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
 lo3,s01f33,p12,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
 lo3,s03f14,p18,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
