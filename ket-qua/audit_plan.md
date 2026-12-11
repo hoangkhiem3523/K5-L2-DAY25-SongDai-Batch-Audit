@@ -39,4 +39,4 @@ Cách rút box: Dùng seed cố định `SongDai`. Với lô bị script cảnh 
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
--
+- thay đổi 16:05: điều chỉnh phân bổ lượt soi giữa 6 lô (lo1: 9, lo2: 3, lo3: 10, lo4: 10, lo5: 2, lo6: 5; tổng 39/40 ≤ 40) vì gặp nhiều box ma E6 trên hàng rào cây khi mở lo1/lo3/lo4, phát hiện thêm lỗi L-YAW ở lo3 qua ảnh camera, và giảm lượt ở 2 lô sạch lo2/lo5.
