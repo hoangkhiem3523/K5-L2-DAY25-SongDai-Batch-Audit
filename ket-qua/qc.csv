@@ -38,24 +38,24 @@ lo4,s04f07,p3,Car,24dd6eed06b54b2b23caa46e1d2d713552ac0f9d5e890ca8052d42474177d5
 lo4,s04f07,p17,Car,24dd6eed06b54b2b23caa46e1d2d713552ac0f9d5e890ca8052d42474177d565,P2,E6,nang,pp_id=552 box ma khong co vat
 lo4,s04f27,p7,Car,24dd6eed06b54b2b23caa46e1d2d713552ac0f9d5e890ca8052d42474177d565,P2,OK,,pp_id=405 dat chuan sau sua L-SIZE
 lo4,s04f27,p14,Cyclist,24dd6eed06b54b2b23caa46e1d2d713552ac0f9d5e890ca8052d42474177d565,P2,OK,,pp_id=357 Cyclist dat chuan
-lo5,s01f18,p7,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f18,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p10,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p28,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p16,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p22,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p23,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p30,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo6,s01f43,p5,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s01f43,p7,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s01f43,p16,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s01f56,p4,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s01f56,p14,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s01f56,p32,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s02f34,p20,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s03f57,p11,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s03f57,p27,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s03f57,p32,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
-lo6,s05f41,p11,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,,,,
+lo5,s01f18,p7,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s01f18,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s01f40,p10,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s01f40,p28,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s02f33,p16,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s02f33,p22,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s04f58,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s05f19,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s05f19,p23,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo5,s05f19,p30,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,"QC dat chuan: lo goc sach loi, day va kich thuoc dung"
+lo6,s01f43,p5,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s01f43,p7,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s01f43,p16,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s01f56,p4,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s01f56,p14,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s01f56,p32,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s02f34,p20,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s03f57,p11,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s03f57,p27,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s03f57,p32,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
+lo6,s05f41,p11,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P3,OK,,QC dat chuan sau sua: day hop da ha -0.52m khop mat duong
